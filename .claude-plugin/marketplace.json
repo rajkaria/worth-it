@@ -1,0 +1,13 @@
+{
+  "name": "worth-it",
+  "description": "Worth It: what a video or podcast changes for you.",
+  "owner": { "name": "Raj Karia", "url": "https://github.com/rajkaria" },
+  "plugins": [
+    {
+      "name": "worth-it",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "What a video or podcast changes for you, with checked quotes."
+    }
+  ]
+}

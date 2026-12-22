@@ -1,0 +1,9 @@
+{
+  "name": "worth-it",
+  "version": "1.0.0",
+  "description": "Paste a video or podcast link and get what it changes for you: a verdict, the parts worth watching, and learnings tied to your own work with checked quotes.",
+  "author": { "name": "Raj Karia", "url": "https://github.com/rajkaria" },
+  "repository": "https://github.com/rajkaria/worth-it",
+  "license": "MIT",
+  "keywords": ["youtube", "podcast", "transcript", "takeaways", "learning", "spotify"]
+}

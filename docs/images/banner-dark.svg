@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="Worth It. An 87-minute podcast shown as a bar, with the 14 minutes worth playing filled in.">
+<rect width="1200" height="440" rx="14" fill="#171d1a"/>
+<g font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="78" y="138" font-size="92" font-weight="800" letter-spacing="-3" fill="#e9eeea">Worth It</text>
+<text x="82" y="194" font-size="29" fill="#a6b2aa">Paste a video or podcast link. Get what it changes for you.</text>
+<text x="80" y="292" font-size="24" fill="#e9eeea"><tspan font-weight="700">87 minutes long.</tspan><tspan dx="10" font-weight="700" fill="#ff7a52">14 worth it for you.</tspan></text>
+<rect x="80" y="318" width="1040" height="34" fill="#36413b"/><rect x="513.1" y="318" width="14.9" height="34" fill="#ff7a52"/><rect x="667.0" y="318" width="59.4" height="34" fill="#ff7a52"/><rect x="970.7" y="318" width="87.3" height="34" fill="#ff7a52"/>
+<text x="80" y="386" font-size="19" fill="#a6b2aa">0:00</text><text x="513.1" y="386" font-size="19" font-weight="600" fill="#e9eeea">36:19</text><text x="667.0" y="386" font-size="19" font-weight="600" fill="#e9eeea">49:13</text><text x="970.7" y="386" font-size="19" font-weight="600" fill="#e9eeea">1:14:41</text>
+<text x="1120" y="386" text-anchor="end" font-size="19" fill="#a6b2aa">1:27:12</text>
+</g></svg>
