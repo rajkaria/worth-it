@@ -261,8 +261,8 @@ flowchart LR
     C --> D{Script checks every<br>quote and time}
     D -- not found --> C
     D -- all found --> E[Your brief]
-    E --> F[(Your library)]
-    F -. earlier learnings .-> C
+    E --> F[(Your library of<br>past learnings)]
+    F -.-> C
 ```
 
 The assistant makes the judgements. The script checks the facts. [More on the design](docs/design.md).
